@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidUILab2</string>
+    <string name="screen_title">Лабораторная №2: Разметка и UI-элементы</string>
+    <string name="hint_name">Введите имя студента</string>
+    <string name="hint_group">Введите группу (например, 23-ВТ-1)</string>
+    <string name="radio_title">Выберите формат обучения:</string>
+    <string name="rb_fulltime">Очный</string>
+    <string name="rb_remote">Дистанционный</string>
+    <string name="cb_agree">Подтверждаю корректность введённых данных</string>
+    <string name="btn_submit">Сформировать карточку</string>
+    <string name="btn_reset">Сбросить поля</string>
+</resources>
